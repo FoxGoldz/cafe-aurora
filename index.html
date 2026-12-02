@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Café Aurora: cafeteria fictícia criada como projeto de estudo em HTML e CSS.">
+  <title>Café Aurora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="marca" href="#">Café Aurora<span>.</span></a>
+
+    <nav aria-label="Navegação principal">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="apresentacao" aria-labelledby="titulo-principal">
+      <div class="apresentacao-texto">
+      <p class="destaque">UMA PAUSA NO SEU DIA</p>
+      <h1 id="titulo-principal">Um bom café.<br>Um novo começo.</h1>
+      <p class="descricao">
+        Café passado na hora, sabores acolhedores e tempo
+        para aproveitar cada gole.
+      </p>
+      <a class="botao" href="#cardapio">Conheça o cardápio</a>
+      </div>
+      <figure class="apresentacao-foto">
+        <img src="imagens/cafe.jpg" alt="Três pessoas seguram bebidas de café, duas com desenhos na espuma" width="1000" height="1000" fetchpriority="high">
+        <figcaption>Pequenas pausas. Bons momentos.</figcaption>
+      </figure>
+    </section>
+
+    <section class="secao" id="cardapio">
+      <p class="destaque">ESCOLHA SUA PAUSA</p>
+      <h2>Nossos favoritos</h2>
+
+      <div class="produtos">
+        <article class="produto">
+          <h3>Espresso</h3>
+          <p>Intenso, encorpado e preparado na hora.</p>
+          <span class="preco">R$ 7,00</span>
+        </article>
+
+        <article class="produto">
+          <h3>Cappuccino</h3>
+          <p>Café, leite cremoso e um toque de chocolate.</p>
+          <span class="preco">R$ 12,00</span>
+        </article>
+
+        <article class="produto">
+          <h3>Bolo de laranja</h3>
+          <p>Uma fatia macia com sabor de receita de casa.</p>
+          <span class="preco">R$ 10,00</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao sobre" id="sobre">
+      <p class="destaque">FEITO PARA ACOLHER</p>
+      <h2>Todo dia merece uma pausa.</h2>
+      <p>
+        O Café Aurora nasceu da ideia de transformar pequenos
+        intervalos em bons momentos. Sente, respire e fique à vontade.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Café Aurora — projeto de estudo de Jorge (Fox).</p>
+    <p>Estabelecimento, produtos e preços fictícios.</p>
+  </footer>
+</body>
+</html>
